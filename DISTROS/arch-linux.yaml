@@ -43,6 +43,7 @@ catalysts:
     - Systemd-boot
     - EFISTUB
     - rEFInd
+    
 antidotes:
   difficulty/maintenance:
     - terminal-phobia
