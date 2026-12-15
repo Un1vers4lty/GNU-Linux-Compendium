@@ -23,7 +23,7 @@
 		5. Tinkerer’s Canvas: Starts out completely blank for the user to make every aspect of it to their tastes. 
 		6.Unbreakable Fortress: Built with a set it and forget it design and locks down core files to be untamperable by accidental user mistakes or bad updates. Gives up on customization for security. 
 		
-	• Primary Use Cases - The specific jobs or workloads the operating system is tailored to handle.
+	• Use Cases - The specific jobs or workloads the operating system is tailored to handle.
 		1. General Use: Everyday tasks like web browsing, watching movies, document editing, and casual computing.
 		2. Gaming: Comes pre-packaged or highly optimized with graphics drivers, compatibility layers (Proton/Wine), and gaming store clients and/or console modes.
 		3. Creative/Multimedia: Tailored for video editing, audio production, and 3D modeling, often featuring low-latency kernels.
