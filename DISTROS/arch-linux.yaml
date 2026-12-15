@@ -1,1 +1,55 @@
+name: Arch Linux
+website: https://archlinux.org
+documentation: https://wiki.archlinux.org
+description: a minimalist, bleeding-edge rolling release which gives total control to users
 
+catalysts:
+  base/family: Arch
+  difficulty: DIY-heavy
+  vibe:
+  - Tinkerer's canvas
+  - Terminal-dweller
+  primary-use-cases:
+  - general-use
+  - development
+  - gaming
+  secondary-use-cases:
+  - creative-multimedia
+  - academic
+  versatility: modular
+  release-model: pure-rolling
+  community-size: highly-popular
+  desktop-environments:
+    - kde plasma
+    - gnome
+    - deepin de
+    - lxqt/lxde
+    - pantheon
+    - cosmic
+    - budgie
+    - xfce
+    - hyprland
+    - sway/i3
+    - mate
+    - cinnamon
+  package-ecosystems/app-delivery:
+    - native repo first
+    - flatpak first
+    - aur native
+  init-systems:
+    - systemd
+  bootloaders:
+    - GRUB2
+    - Systemd-boot
+    - EFISTUB
+    - rEFInd
+antidotes:
+  difficulty/maintenance:
+    - terminal-phobia
+    - maintenance fatigue
+    - update anxiety
+    - manual installer dread
+  interface/flow:
+  capability/bloat:
+    - setup friction
+  ecosystem/support:
