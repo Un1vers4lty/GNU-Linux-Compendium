@@ -18,13 +18,13 @@ This application has two main users which it's targeting which are newcomers and
 
 ## The tech-stack used to make it and why?
 1. Frontend & Shell:
-  - What its made with: Tauri + lightweight web framework (Svelte or Vue)
+  - What its made with: Tauri + lightweight web framework (SvelteKit)
   - Why it's made with that: Tauri uses the hosts system’s native webview instead of bundling a heavy browser engine such as Electron. This keeps the app bundle size microscopic (hopefully under a few megabytes) and memory consumption low, while web frameworks like Svelte or Vue ensures that the reactive user interface renders instantly.
 2. Core Engine & Parser:
-  - What its made with: Rust
+  - What its made with: Rust (and maybe C)
   - Why it's made with that: Rust provides blazing-fast string and file parsing speeds with zero-cost abstractions. Because it compiles directly to the native machine code, it can execute complex intent-matching algorithms and natural language tag lookups locally in milliseconds without bogging down the user’s system.
 3. Data Storage:
-  - What its made with: YAML for source files + Embedded SQLite for Runtime
+  - What its made with: YAML for source files + Embedded SQLite (maybe some Postgre/MySQL attachments) for Runtime
   - Why it's made with that: YAML files allow open-source contributors to easily submit distro updates via simple GitHub pull requests. At app launch, the Rust core ingests those files into a local embedded SQLite database, giving you lightning-fast relational querying for complex multi-tag filtering.
 4. Virtualization:
   - What its made with: Native Virtualization Framework (KVM on Linux, HVF on Mac, and WHP on Windows)
