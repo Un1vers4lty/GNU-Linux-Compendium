@@ -23,8 +23,8 @@ To help us triage quickly, please include:
 ## What to Expect
 1. **Acknowledgment:** We aim to acknowledge receipt of your report within `[2–5 business days]`.
 2. **Status Updates:** You can expect a status update at least once every `[7–14 days]` until the issue is resolved or closed.
-  - **If Accepted:** We will confirm the vulnerability, assess its severity, and work on a fix. We may reach out for clarification or testing help. Once a patch is ready, we will coordinate disclosure timing with you and credit you in the release notes/advisory unless you prefer to remain anonymous.
-  - **If Declined:** If we determine the report is not a security vulnerability, is already known, cannot be reproduced, or falls outside our scope, we will explain our reasoning and share any relevant context before closing the report.
+    - **If Accepted:** We will confirm the vulnerability, assess its severity, and work on a fix. We may reach out for clarification or testing help. Once a patch is ready, we will coordinate disclosure timing with you and credit you in the release notes/advisory unless you prefer to remain anonymous.
+    - **If Declined:** If we determine the report is not a security vulnerability, is already known, cannot be reproduced, or falls outside our scope, we will explain our reasoning and share any relevant context before closing the report.
 
 ## Scope & Good-Faith Research
 - **In Scope:** Vulnerabilities in `[project name]` source code, packages, or official configurations that compromise confidentiality, integrity, or availability.
