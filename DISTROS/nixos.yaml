@@ -1,10 +1,10 @@
-name:
-website: 
-documentation: 
+name: NixOS
+website: https://nixos.org
+documentation: https://wiki.nixos.org
 description:
 
 catalysts:
-  base/family: 
+  base/family: Independent
   difficulty: 
   vibe:
   primary-use-cases:
