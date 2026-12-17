@@ -1,1 +1,24 @@
+name:
+website: 
+documentation: 
+description:
 
+catalysts:
+  base/family: 
+  difficulty: 
+  vibe:
+  primary-use-cases:
+  secondary-use-cases:
+  versatility:
+  release-model:
+  community-size:
+  desktop-environments:
+  package-ecosystems/app-delivery:
+  init-systems: 
+  bootloaders:
+    
+antidotes:
+  difficulty/maintenance:
+  interface/flow:
+  capability/bloat:
+  ecosystem/support:
